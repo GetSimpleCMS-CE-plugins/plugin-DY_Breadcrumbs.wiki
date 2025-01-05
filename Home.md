@@ -39,7 +39,7 @@ An example of using DY Breadcrumbs to display breadcrumbs on the current page of
 
 ```php
 <ol>
-    <?php dyGetBreadcrumbs(get_page_slug(false), true, 'Главная', 0, 0, false, false, false); ?>
+    <?php dyGetBreadcrumbs(get_page_slug(false), true, 'Home', 0, 0, false, false, false); ?>
 </ol>
 ```
 
@@ -47,9 +47,9 @@ As a result of executing the above code, the following bulleted list will be gen
 
 ```
 <ol>
-    <li><a href="http://dimayakovlev.ru/">Главная</a></li>
-    <li><a href="http://dimayakovlev.ru/parent-page/">Родительская страница</a><li>
-    <li class="current active">Дочерняя страница</li>
+    <li><a href="http://dimayakovlev.ru/">Home</a></li>
+    <li><a href="http://dimayakovlev.ru/parent-page/">Parent page</a><li>
+    <li class="current active">Child page</li>
 </ol>
 ```
 
@@ -73,7 +73,7 @@ DY Breadcrumbs and Bootstrap
 
 When using DY Breadcrumbs with the Bootstrap framework, simply add the breadcrumbs class to the element wrapping the list you're displaying:
 
-```
+```php
 <ol class="breadcrumbs" itemscope itemtype="https://schema.org/BreadcrumbList">
     <?php dyGetBreadcrumbs(get_page_slug(false)); ?>
 </ol>
