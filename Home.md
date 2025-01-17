@@ -77,3 +77,4 @@ When using DY Breadcrumbs with the Bootstrap framework, simply add the breadcrum
 <ol class="breadcrumbs" itemscope itemtype="https://schema.org/BreadcrumbList">
     <?php dyGetBreadcrumbs(get_page_slug(false)); ?>
 </ol>
+```
